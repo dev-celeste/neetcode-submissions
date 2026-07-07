@@ -1,4 +1,4 @@
-class Solution {
+/*#1 Given an integer array nums, return true if any value appears more than once in the array, otherwise return false. */class Solution {
     public boolean hasDuplicate(int[] nums) {
         for (int i = 0; i < nums.length; i++) {
             for (int j = i + 1; j < nums.length; j++) {
